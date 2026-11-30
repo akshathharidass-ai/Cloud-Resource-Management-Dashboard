@@ -345,6 +345,35 @@ function App() {
       {/* Main Content */}
       <main className="main-content">
 
+
+{/* Project Information */}
+<section className="resource-section">
+  <h2>Project Information</h2>
+
+  <div className="summary-cards">
+    <div className="card">
+      <h3>Project</h3>
+      <p>CloudMonitor</p>
+    </div>
+
+    <div className="card">
+      <h3>AWS Region</h3>
+      <p>{selectedRegion}</p>
+    </div>
+
+    <div className="card">
+      <h3>Monitored Services</h3>
+      <p>4</p>
+    </div>
+
+    <div className="card">
+      <h3>Version</h3>
+      <p>1.0.0</p>
+    </div>
+  </div>
+</section>
+
+
         {/* Header */}
         <header className="topbar">
           <h1>Cloud Resource Dashboard</h1>
