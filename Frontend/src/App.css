@@ -228,3 +228,36 @@ td {
   border-radius: 6px;
   background: white;
 }
+
+
+/* EC2 Instance Status Badges */
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.running {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.stopped {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.pending,
+.status-badge.stopping {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.terminated {
+  background-color: #e5e7eb;
+  color: #374151;
+}
